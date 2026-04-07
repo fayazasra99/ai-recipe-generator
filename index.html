@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FraudShield Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <aside class="sidebar" id="sidebar">
+        <div class="logo">
+          <div class="logo-badge">FS</div>
+          <div>
+            <h1>FraudShield</h1>
+            <p>Detection Suite</p>
+          </div>
+        </div>
+
+        <div class="menu-group">
+          <p class="menu-title">Menu</p>
+          <button class="menu-btn active">Dashboard</button>
+          <button class="menu-btn">Case Monitoring</button>
+          <button class="menu-btn">Real-time Alerts</button>
+          <button class="menu-btn">Model Performance</button>
+          <button class="menu-btn">Mentor Insights</button>
+          <button class="menu-btn">Export Reports</button>
+        </div>
+
+        <div class="risk-box">
+          <p>Fraud Risk Index</p>
+          <h3>Low to Moderate</h3>
+          <div class="progress">
+            <span style="width: 42%"></span>
+          </div>
+        </div>
+      </aside>
+
+      <section class="content">
+        <header class="topbar">
+          <div class="left-controls">
+            <button class="icon-btn" id="menuToggle">☰</button>
+            <h2>UPI Fraud Monitoring Dashboard</h2>
+          </div>
+          <div class="right-controls">
+            <button class="chip">Live Feed</button>
+            <button class="chip ghost" id="openAuth">Login / Register</button>
+          </div>
+        </header>
+
+        <section class="banner">
+          <div>
+            <p class="eyebrow">INDUSTRY READY • MENTOR FRIENDLY</p>
+            <h3>All bars, menus, sidebars and analytics in one polished interface.</h3>
+            <p>
+              Designed like modern fraud-detection products: clear hierarchy, actionable insights,
+              and investor-grade visual quality for presentations.
+            </p>
+          </div>
+          <div class="banner-metrics">
+            <article>
+              <small>Transactions Checked</small>
+              <strong>1.25M</strong>
+            </article>
+            <article>
+              <small>Suspected Cases</small>
+              <strong>3,412</strong>
+            </article>
+            <article>
+              <small>Model Precision</small>
+              <strong>96.1%</strong>
+            </article>
+          </div>
+        </section>
+
+        <section class="grid">
+          <article class="card wide">
+            <div class="card-head">
+              <h4>Fraud Trend Graph (24h)</h4>
+              <span class="tag">Updated now</span>
+            </div>
+            <div class="bars">
+              <span style="height: 38%"></span>
+              <span style="height: 56%"></span>
+              <span style="height: 34%"></span>
+              <span style="height: 72%"></span>
+              <span style="height: 62%"></span>
+              <span style="height: 80%"></span>
+              <span style="height: 44%"></span>
+              <span style="height: 70%"></span>
+              <span style="height: 58%"></span>
+              <span style="height: 76%"></span>
+            </div>
+          </article>
+
+          <article class="card">
+            <h4>Live Channel Status</h4>
+            <ul class="status-list">
+              <li><span>UPI Gateway A</span><b class="ok">Healthy</b></li>
+              <li><span>UPI Gateway B</span><b class="warn">High Load</b></li>
+              <li><span>NLP Flagger</span><b class="ok">Stable</b></li>
+              <li><span>SMS Analyzer</span><b class="ok">Stable</b></li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h4>Mentor Checklist</h4>
+            <ul class="todo-list">
+              <li>✔ Add demo case study samples</li>
+              <li>✔ Show ROC / precision visuals</li>
+              <li>⏳ Integrate final API endpoint</li>
+              <li>⏳ Add downloadable executive report</li>
+            </ul>
+          </article>
+
+          <article class="card wide">
+            <div class="card-head">
+              <h4>Suspicious Activity Table</h4>
+              <span class="tag danger">Priority Review</span>
+            </div>
+            <table>
+              <thead>
+                <tr>
+                  <th>Case ID</th>
+                  <th>Region</th>
+                  <th>Amount</th>
+                  <th>Risk Score</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>#UPI-9012</td>
+                  <td>Mumbai</td>
+                  <td>₹84,000</td>
+                  <td>91</td>
+                  <td><span class="pill danger">Escalated</span></td>
+                </tr>
+                <tr>
+                  <td>#UPI-9031</td>
+                  <td>Bengaluru</td>
+                  <td>₹27,500</td>
+                  <td>76</td>
+                  <td><span class="pill">Investigating</span></td>
+                </tr>
+                <tr>
+                  <td>#UPI-9060</td>
+                  <td>Delhi</td>
+                  <td>₹12,900</td>
+                  <td>68</td>
+                  <td><span class="pill">Reviewing</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </article>
+        </section>
+      </section>
+    </div>
+
+    <div class="auth-modal" id="authModal" hidden>
+      <div class="auth-card">
+        <div class="auth-head">
+          <h3>Access FraudShield</h3>
+          <button class="icon-btn" id="closeAuth">✕</button>
+        </div>
+
+        <div class="tabs">
+          <button class="tab active" data-tab="login">Login</button>
+          <button class="tab" data-tab="signup">Register</button>
+        </div>
+
+        <form id="loginForm" class="auth-form active">
+          <label>Email</label>
+          <input type="email" placeholder="you@domain.com" required />
+          <label>Password</label>
+          <input type="password" placeholder="••••••••" required />
+          <button type="submit">Login</button>
+        </form>
+
+        <form id="signupForm" class="auth-form">
+          <label>Full Name</label>
+          <input type="text" placeholder="Your name" required />
+          <label>Email</label>
+          <input type="email" placeholder="you@domain.com" required />
+          <label>Create Password</label>
+          <input type="password" placeholder="minimum 8 chars" required />
+          <button type="submit">Create account</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
